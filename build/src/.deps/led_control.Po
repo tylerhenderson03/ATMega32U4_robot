@@ -1,0 +1,20 @@
+led_control.o: ../../src/led_control.c ../../src/led_ctrl.h \
+ /opt/local/lib/gcc/avr/14.2.0/include/stdint.h \
+ /opt/local/avr/include/stdint.h /opt/local/avr/include/avr/io.h \
+ /opt/local/avr/include/avr/sfr_defs.h /opt/local/avr/include/inttypes.h \
+ /opt/local/avr/include/avr/iom32u4.h \
+ /opt/local/avr/include/avr/portpins.h \
+ /opt/local/avr/include/avr/common.h /opt/local/avr/include/avr/version.h \
+ /opt/local/avr/include/avr/fuse.h /opt/local/avr/include/avr/lock.h
+../../src/led_ctrl.h:
+/opt/local/lib/gcc/avr/14.2.0/include/stdint.h:
+/opt/local/avr/include/stdint.h:
+/opt/local/avr/include/avr/io.h:
+/opt/local/avr/include/avr/sfr_defs.h:
+/opt/local/avr/include/inttypes.h:
+/opt/local/avr/include/avr/iom32u4.h:
+/opt/local/avr/include/avr/portpins.h:
+/opt/local/avr/include/avr/common.h:
+/opt/local/avr/include/avr/version.h:
+/opt/local/avr/include/avr/fuse.h:
+/opt/local/avr/include/avr/lock.h:

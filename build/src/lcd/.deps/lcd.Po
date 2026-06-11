@@ -1,0 +1,32 @@
+lcd/lcd.o: ../../src/lcd/lcd.c ../config.h \
+ /opt/local/avr/include/stdlib.h \
+ /opt/local/lib/gcc/avr/14.2.0/include/stddef.h \
+ /opt/local/avr/include/avr/io.h /opt/local/avr/include/avr/sfr_defs.h \
+ /opt/local/avr/include/inttypes.h \
+ /opt/local/lib/gcc/avr/14.2.0/include/stdint.h \
+ /opt/local/avr/include/stdint.h /opt/local/avr/include/avr/iom32u4.h \
+ /opt/local/avr/include/avr/portpins.h \
+ /opt/local/avr/include/avr/common.h /opt/local/avr/include/avr/version.h \
+ /opt/local/avr/include/avr/fuse.h /opt/local/avr/include/avr/lock.h \
+ /opt/local/avr/include/util/delay.h \
+ /opt/local/avr/include/util/delay_basic.h ../../src/lcd/lcd_config.h \
+ ../../src/lcd/lcd.h ../../src/lcd/glyph.h
+../config.h:
+/opt/local/avr/include/stdlib.h:
+/opt/local/lib/gcc/avr/14.2.0/include/stddef.h:
+/opt/local/avr/include/avr/io.h:
+/opt/local/avr/include/avr/sfr_defs.h:
+/opt/local/avr/include/inttypes.h:
+/opt/local/lib/gcc/avr/14.2.0/include/stdint.h:
+/opt/local/avr/include/stdint.h:
+/opt/local/avr/include/avr/iom32u4.h:
+/opt/local/avr/include/avr/portpins.h:
+/opt/local/avr/include/avr/common.h:
+/opt/local/avr/include/avr/version.h:
+/opt/local/avr/include/avr/fuse.h:
+/opt/local/avr/include/avr/lock.h:
+/opt/local/avr/include/util/delay.h:
+/opt/local/avr/include/util/delay_basic.h:
+../../src/lcd/lcd_config.h:
+../../src/lcd/lcd.h:
+../../src/lcd/glyph.h:
